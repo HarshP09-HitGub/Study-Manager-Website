@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Task</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo-container">
+
+            <img src="images/logo.png" alt="Study Manager Logo">
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="addtask.html" class="active">Add Task</a></li>
+
+            <li><a href="tasks.html">Tasks</a></li>
+
+            <li><a href="tracker.html">Tracker</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li>
+
+                <a href="#" onclick="logout()">
+
+                    Logout
+
+                </a>
+
+            </li>
+
+        </ul>
+
+        <button id="darkModeToggle">
+
+            Dark Mode
+
+        </button>
+
+    </nav>
+
+    <section class="addtask-header">
+
+        <h2>Add New Task</h2>
+
+        <p>
+            Enter assessment information and organise upcoming tasks.
+        </p>
+
+    </section>
+
+    <section class="task-form-section">
+
+        <form class="task-form" id="taskForm">
+
+            <label>Task Name</label>
+
+            <input type="text" id="taskName" placeholder="Enter task name" required>
+
+            <label>Subject</label>
+
+            <input type="text" id="subject" placeholder="Enter subject" required>
+
+            <label>Due Date</label>
+
+            <input type="date" id="dueDate" required>
+
+            <label>Priority</label>
+
+            <select id="priority">
+
+                <option>High</option>
+
+                <option>Medium</option>
+
+                <option>Low</option>
+
+            </select>
+
+            <label>Status</label>
+
+            <select id="status">
+
+                <option>Not Started</option>
+
+                <option>In Progress</option>
+
+                <option>Completed</option>
+
+            </select>
+
+            <label>Description</label>
+
+            <textarea id="description" placeholder="Enter task details"></textarea>
+
+            <button type="submit">
+
+                Add Task
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Study Manager | Enterprise Computing Project
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

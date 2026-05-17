@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo-container">
+
+            <img src="images/logo.png" alt="Study Manager Logo">
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+
+            <li><a href="addtask.html">Add Task</a></li>
+
+            <li><a href="tasks.html">Tasks</a></li>
+
+            <li><a href="tracker.html">Tracker</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li>
+
+    <a href="#" onclick="logout()">
+
+        Logout
+
+    </a>
+
+</li>
+
+        </ul>
+
+        <button id="darkModeToggle">
+
+    Dark Mode
+
+</button>
+
+    </nav>
+
+    <section class="dashboard-header">
+
+        <h2>Dashboard Overview</h2>
+
+        <p>
+            Monitor assessments, deadlines, and study progress.
+        </p>
+
+    </section>
+
+    <section class="stats-container">
+
+        <div class="stats-card">
+
+            <h3 id="totalTasks">0</h3>
+
+            <p>Total Tasks</p>
+
+        </div>
+
+        <div class="stats-card">
+
+            <h3 id="completedTasks">0</h3>
+
+            <p>Completed Tasks</p>
+
+        </div>
+
+        <div class="stats-card">
+
+            <h3 id="pendingTasks">0</h3>
+
+            <p>Pending Tasks</p>
+
+        </div>
+
+    </section>
+
+<section class="notifications-section">
+
+    <h2>Upcoming Deadlines</h2>
+
+    <div id="notificationsContainer">
+
+    </div>
+
+</section>
+
+    <section class="recent-tasks">
+
+        <h2>Recent Completed Tasks</h2>
+
+        <div id="recentTasksContainer">
+
+        </div>
+
+        <button class="clear-btn" onclick="clearRecentTasks()">
+
+            Clear Recent Tasks
+
+        </button>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Study Manager | Enterprise Computing Project
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

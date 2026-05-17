@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo-container">
+
+    <img src="images/logo.png" alt="Study Manager Logo">
+
+</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="addtask.html">Add Task</a></li>
+
+            <li><a href="tasks.html">Tasks</a></li>
+
+            <li><a href="tracker.html">Tracker</a></li>
+
+            <li><a href="profile.html" class="active">Profile</a></li>
+
+            <li>
+
+    <a href="#" onclick="logout()">
+
+        Logout
+
+    </a>
+
+</li>
+        </ul>
+
+        <button id="darkModeToggle">
+
+    Dark Mode
+
+</button>
+
+    </nav>
+
+    <section class="profile-header">
+
+        <h2>User Profile</h2>
+
+        <p>
+            View account information and study statistics.
+        </p>
+
+    </section>
+
+    <section class="profile-container">
+
+        <div class="profile-card">
+
+            <h3>Username</h3>
+
+<p id="profileUsername">Student User</p>
+
+        </div>
+
+        <div class="profile-card">
+
+            <h3>Role</h3>
+
+            <p>Year 12 Student</p>
+
+        </div>
+
+        <div class="profile-card">
+
+            <h3>Email</h3>
+
+            <p>Student.User@education.nsw.gov.au</p>
+
+        </div>
+
+    </section>
+
+    <section class="profile-stats">
+
+        <div class="profile-stat-card">
+
+            <h3>Tasks Completed</h3>
+
+            <p id="profileCompletedTasks">0</p>
+
+        </div>
+
+        <div class="profile-stat-card">
+
+            <h3>Required Study Hours</h3>
+
+            <p id="profilePendingTasks">0</p>
+
+        </div>
+
+    </section>
+
+    <div class="logout-container">
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+    <footer>
+
+        <p>
+            © 2026 Study Manager | Enterprise Computing Project
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo-container">
+
+            <img src="images/logo.png" alt="Study Manager Logo">
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="addtask.html">Add Task</a></li>
+
+            <li><a href="tasks.html">Tasks</a></li>
+
+            <li><a href="tracker.html" class="active">Tracker</a></li>
+
+            <li><a href="profile.html">Profile</a></li>
+
+            <li>
+
+    <a href="#" onclick="logout()">
+
+        Logout
+
+    </a>
+
+</li>
+
+        </ul>
+
+        <button id="darkModeToggle">
+
+    Dark Mode
+
+</button>
+
+    </nav>
+
+    <section class="tracker-header">
+
+        <h2>Study Tracker</h2>
+
+        <p>
+            Monitor study progress and manage productivity.
+        </p>
+
+    </section>
+
+    <section class="tracker-section">
+
+        <h2>Study Progress Tracker</h2>
+
+        <div class="tracker-card">
+
+            <h3 id="completionPercentage">0%</h3>
+
+            <p>Task Completion Rate</p>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill" id="progressFill">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Study Manager | Enterprise Computing Project
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
